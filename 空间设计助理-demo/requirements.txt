@@ -1,0 +1,6 @@
+ezdxf==1.4.5
+reportlab>=4.0,<5
+PyMuPDF>=1.23,<2
+pypdf>=5.0,<6
+pycryptodome>=3.20,<4
+lark-oapi>=1.4.0,<2

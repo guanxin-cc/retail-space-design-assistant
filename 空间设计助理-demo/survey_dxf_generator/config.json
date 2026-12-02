@@ -1,0 +1,28 @@
+{
+  "seed": 20261020,
+  "count": 10,
+  "shape_cycle": [
+    "矩形",
+    "正方形",
+    "L型",
+    "T型",
+    "凹字形(U型)",
+    "多边形",
+    "不规则形",
+    "矩形",
+    "L型",
+    "不规则形"
+  ],
+  "width_range_mm": [6200, 11200],
+  "depth_range_mm": [6500, 12800],
+  "height_range_mm": [3000, 4300],
+  "wall_thickness_mm": [180, 200, 240],
+  "object_counts": {
+    "doors": 1,
+    "windows": 1,
+    "columns_max": 2,
+    "beams": 1,
+    "pipes": 1,
+    "water_points": 1
+  }
+}
