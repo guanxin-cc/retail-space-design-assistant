@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150">
+  <rect x="1" y="1" width="558" height="148" rx="18" fill="#F5F2E9" stroke="#DED9C8" stroke-width="1.5"/>
+  <rect x="27" y="27" width="96" height="96" rx="22" fill="#2E5A45"/>
+  <text x="75" y="91" text-anchor="middle" font-family="Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="52" fill="#F5F2E9">S</text>
+  <text x="149" y="76" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="6" fill="#22302A">STUDIO / ASSIST</text>
+  <text x="150" y="107" font-family="'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="12.5" letter-spacing="2.5" fill="#70766B">SPACE DESIGN OPERATIONS · 空间设计助理</text>
+</svg>

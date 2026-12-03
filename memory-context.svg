@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
+  <title id="title">空间设计助理 Agent 的记忆与上下文架构</title>
+  <desc id="desc">Gateway 根据渠道身份、当前项目和任务类型，组合长期记忆与短期上下文供 Agent 使用。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#638574"/>
+    </marker>
+    <style>
+      .bg{fill:#f6f5ef}.card{fill:#fffefa;stroke:#d9e0d6;stroke-width:2}.dark{fill:#244c3d}.mint{fill:#e8f0e8;stroke:#9ab4a1}.blue{fill:#edf2f8;stroke:#b8c8dc}.sand{fill:#faf0df;stroke:#dfc18e}.line{stroke:#789583;stroke-width:3;fill:none;marker-end:url(#arrow)}.divider{stroke:#d9e0d6;stroke-width:2}.title{font:700 30px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#203a2e}.subtitle{font:16px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#64746a}.h{font:700 20px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#244c3d}.body{font:16px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#3e5046}.small{font:14px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#66766c}.tag{font:700 13px 'Segoe UI','Microsoft YaHei',sans-serif;letter-spacing:1px;fill:#fffefa}.number{font:700 14px 'Segoe UI','Microsoft YaHei',sans-serif;fill:#fffefa}.center{text-anchor:middle}
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="980" rx="24"/>
+  <text class="title" x="56" y="66">记忆随身份与项目切换</text>
+  <text class="subtitle" x="56" y="98">每次请求只装配当前任务需要的上下文；跨端共享项目与偏好，聊天记录仍按渠道隔离。</text>
+
+  <rect class="card" x="56" y="132" width="220" height="104" rx="16"/>
+  <text class="h center" x="166" y="174">接入渠道</text>
+  <text class="body center" x="166" y="205">网页 · 飞书</text>
+  <path class="line" d="M282 184H338"/>
+  <rect class="dark" x="350" y="132" width="250" height="104" rx="16"/>
+  <text class="tag center" x="475" y="173">GATEWAY</text>
+  <text class="tag center" x="475" y="204">识别设计师与当前项目</text>
+  <path class="line" d="M606 184H662"/>
+  <rect class="mint" x="674" y="132" width="360" height="104" rx="16"/>
+  <text class="h center" x="854" y="174">上下文组装</text>
+  <text class="body center" x="854" y="205">身份 + 项目 + 渠道 + 当前任务</text>
+  <path class="line" d="M1040 184H1096"/>
+  <rect class="dark" x="1108" y="132" width="276" height="104" rx="16"/>
+  <text class="tag center" x="1246" y="174">AGENT / LLM</text>
+  <text class="tag center" x="1246" y="205">回答或执行工作流</text>
+
+  <rect class="card" x="56" y="276" width="650" height="526" rx="20"/>
+  <rect class="dark" x="56" y="276" width="650" height="58" rx="20"/>
+  <path d="M56 314H706V334H56Z" fill="#244c3d"/>
+  <text class="tag" x="82" y="313">LONG-TERM MEMORY · 长期记忆</text>
+
+  <rect class="mint" x="82" y="360" width="598" height="112" rx="14"/>
+  <circle cx="113" cy="393" r="18" fill="#638574"/><text class="number center" x="113" y="398">01</text>
+  <text class="h" x="145" y="397">基础提示与工具定义</text>
+  <text class="body" x="145" y="428">稳定的角色边界、项目规则和可调用工具说明</text>
+  <text class="small" x="145" y="453">来源：项目 Prompt、Skills 与工具配置；不是从用户对话自动学习</text>
+
+  <rect class="blue" x="82" y="490" width="598" height="112" rx="14"/>
+  <circle cx="113" cy="523" r="18" fill="#647d9d"/><text class="number center" x="113" y="528">02</text>
+  <text class="h" x="145" y="527">设计师偏好 · designer_id</text>
+  <text class="body" x="145" y="558">设计师确认并保存的关注点与表达方式，绑定渠道后共享</text>
+  <text class="small" x="145" y="583">新对话或新任务载入；不覆盖客户需求、品牌强制项或测绘事实</text>
+
+  <rect class="sand" x="82" y="620" width="598" height="152" rx="14"/>
+  <circle cx="113" cy="653" r="18" fill="#b28b4e"/><text class="number center" x="113" y="658">03</text>
+  <text class="h" x="145" y="657">项目档案 · designer_id + project_id</text>
+  <text class="body" x="145" y="688">结构化任务书、品牌手册、CAD 事实、测绘检查与流程产物</text>
+  <text class="small" x="145" y="717">SQLite 保存来源文件、版本与状态；切换项目就载入对应档案</text>
+  <text class="small" x="145" y="744">新文件形成新版本，旧结构化记忆标记为 superseded</text>
+
+  <rect class="card" x="734" y="276" width="650" height="526" rx="20"/>
+  <rect fill="#516c88" x="734" y="276" width="650" height="58" rx="20"/>
+  <path d="M734 314H1384V334H734Z" fill="#516c88"/>
+  <text class="tag" x="760" y="313">WORKING CONTEXT · 短期工作上下文</text>
+
+  <rect class="blue" x="760" y="360" width="598" height="150" rx="14"/>
+  <circle cx="791" cy="393" r="18" fill="#647d9d"/><text class="number center" x="791" y="398">04</text>
+  <text class="h" x="823" y="397">历史问答 · channel + conversation_id</text>
+  <text class="body" x="823" y="428">普通聊天带入最近 16 条消息</text>
+  <text class="small" x="823" y="457">网页与飞书分开保存，不把两端聊天记录混在一起</text>
+  <text class="small" x="823" y="482">选择项目后，另外附加该项目记忆</text>
+
+  <rect class="mint" x="760" y="530" width="598" height="112" rx="14"/>
+  <circle cx="791" cy="563" r="18" fill="#638574"/><text class="number center" x="791" y="568">05</text>
+  <text class="h" x="823" y="567">当前工作流 Skill</text>
+  <text class="body" x="823" y="598">按任务载入需求拆解、品牌提取或案例分析规则</text>
+  <text class="small" x="823" y="623">Skill 是流程指引，实际处理由 Agent 工作流与工具完成</text>
+
+  <rect class="sand" x="760" y="662" width="598" height="110" rx="14"/>
+  <circle cx="791" cy="695" r="18" fill="#b28b4e"/><text class="number center" x="791" y="700">06</text>
+  <text class="h" x="823" y="699">本次任务状态</text>
+  <text class="body" x="823" y="730">计划、进度、证据、待确认项与工具结果引用</text>
+  <text class="small" x="823" y="755">超限时只压缩旧进度；普通聊天目前按 16 条截取，不做摘要压缩</text>
+
+  <rect class="dark" x="56" y="830" width="1328" height="104" rx="18"/>
+  <text class="tag" x="86" y="870">切换项目</text>
+  <text class="tag" x="86" y="900">→ 项目记忆随之切换</text>
+  <line x1="390" y1="850" x2="390" y2="914" stroke="#648475" stroke-width="2"/>
+  <text class="tag" x="430" y="870">切换渠道</text>
+  <text class="tag" x="430" y="900">→ 共用偏好与项目；聊天历史仍隔离</text>
+  <line x1="880" y1="850" x2="880" y2="914" stroke="#648475" stroke-width="2"/>
+  <text class="tag" x="920" y="870">需求更新</text>
+  <text class="tag" x="920" y="900">→ 新版本可追溯；变更影响仍需人工核验</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="600" viewBox="0 0 1160 600">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#2E5A45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .kicker  { font: 12px 'SF Mono','Cascadia Mono',Consolas,monospace; letter-spacing: 4px; fill: #70766B; }
+      .mono    { font-family: 'SF Mono','Cascadia Mono',Consolas,monospace; fill: #70766B; }
+      .mono-g  { font-family: 'SF Mono','Cascadia Mono',Consolas,monospace; fill: #2E5A45; }
+      .mono-c  { font-family: 'SF Mono','Cascadia Mono',Consolas,monospace; fill: #EDEAE0; }
+      .chip-t  { font: 600 15.5px -apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; fill: #22302A; }
+      .serif   { font-family: Georgia,'Songti SC','Noto Serif CJK SC','SimSun',serif; fill: #22302A; }
+      .serif-c { font-family: Georgia,'Songti SC','Noto Serif CJK SC','SimSun',serif; fill: #F5F2E9; }
+      .item    { font: 14px -apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; fill: #2A3430; }
+      .item-c  { font: 14px -apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; fill: #F5F2E9; }
+      .glyph   { fill: none; stroke: #F5F2E9; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+      .flow    { fill: none; stroke: #2E5A45; stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <!-- canvas -->
+  <rect x="1" y="1" width="1158" height="598" rx="20" fill="#F5F2E9" stroke="#DED9C8" stroke-width="1.5"/>
+  <text class="kicker" x="60" y="56">ARCHITECTURE · MULTI-CHANNEL · ONE AGENT</text>
+
+  <!-- ===== platforms ===== -->
+  <!-- chip 1: web -->
+  <g>
+    <rect x="60" y="116" width="240" height="76" rx="14" fill="#FDFCF8" stroke="#DED9C8" stroke-width="1.3"/>
+    <rect x="78" y="133" width="42" height="42" rx="11" fill="#2E5A45"/>
+    <g transform="translate(78,133)">
+      <rect class="glyph" x="9" y="11" width="24" height="20" rx="3"/>
+      <path class="glyph" d="M9,17 H33"/>
+      <circle cx="13.5" cy="14" r="1.1" fill="#F5F2E9"/>
+      <circle cx="17.5" cy="14" r="1.1" fill="#F5F2E9"/>
+    </g>
+    <text class="chip-t" x="134" y="150">网页端</text>
+    <text class="mono" x="134" y="172" font-size="11">WEB CONSOLE</text>
+  </g>
+  <!-- chip 2: feishu -->
+  <g>
+    <rect x="60" y="210" width="240" height="76" rx="14" fill="#FDFCF8" stroke="#DED9C8" stroke-width="1.3"/>
+    <rect x="78" y="227" width="42" height="42" rx="11" fill="#2E5A45"/>
+    <g transform="translate(78,227)">
+      <rect class="glyph" x="9" y="10" width="24" height="17" rx="4"/>
+      <path class="glyph" d="M14,27 L14,33 L20,27"/>
+    </g>
+    <text class="chip-t" x="134" y="244">飞书机器人</text>
+    <text class="mono" x="134" y="266" font-size="11">FEISHU BOT</text>
+  </g>
+  <!-- chip 3: wecom -->
+  <g>
+    <rect x="60" y="304" width="240" height="76" rx="14" fill="#FDFCF8" stroke="#DED9C8" stroke-width="1.3"/>
+    <rect x="78" y="321" width="42" height="42" rx="11" fill="#2E5A45"/>
+    <g transform="translate(78,321)">
+      <rect class="glyph" x="12" y="8" width="18" height="25" rx="2"/>
+      <rect x="16.5" y="12.5" width="3" height="3" fill="#F5F2E9"/>
+      <rect x="22.5" y="12.5" width="3" height="3" fill="#F5F2E9"/>
+      <rect x="16.5" y="18.5" width="3" height="3" fill="#F5F2E9"/>
+      <rect x="22.5" y="18.5" width="3" height="3" fill="#F5F2E9"/>
+      <path class="glyph" d="M21,33 V28 H24.5 V33"/>
+    </g>
+    <text class="chip-t" x="134" y="338">企业微信</text>
+    <text class="mono" x="134" y="360" font-size="11">WECOM</text>
+  </g>
+  <!-- chip 4: scheduler -->
+  <g>
+    <rect x="60" y="398" width="240" height="76" rx="14" fill="#FDFCF8" stroke="#DED9C8" stroke-width="1.3"/>
+    <rect x="78" y="415" width="42" height="42" rx="11" fill="#2E5A45"/>
+    <g transform="translate(78,415)">
+      <circle class="glyph" cx="21" cy="21" r="11"/>
+      <path class="glyph" d="M21,21 V14 M21,21 L26.5,23.5"/>
+    </g>
+    <text class="chip-t" x="134" y="432">定时任务</text>
+    <text class="mono" x="134" y="454" font-size="11">SCHEDULER</text>
+  </g>
+
+  <!-- flows: platforms -> gateway (two-way) -->
+  <path class="flow" d="M300,154 C355,154 365,180 416,180" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path class="flow" d="M300,248 C350,248 370,253 416,253" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path class="flow" d="M300,342 C350,342 370,327 416,327" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path class="flow" d="M300,436 C355,436 365,400 416,400" marker-start="url(#arr)" marker-end="url(#arr)"/>
+
+  <!-- ===== gateway ===== -->
+  <rect x="420" y="140" width="320" height="300" rx="18" fill="#FDFCF8" stroke="#2E5A45" stroke-width="1.8"/>
+  <text class="mono-g" x="444" y="178" font-size="12" letter-spacing="3">AGENT GATEWAY</text>
+  <text class="serif" x="444" y="210" font-size="23">统一接入网关</text>
+  <text class="mono" x="444" y="232" font-size="11">agent_gateway.py</text>
+  <line x1="444" y1="250" x2="716" y2="250" stroke="#E4DFCE" stroke-width="1.2"/>
+
+  <rect x="446" y="271" width="8" height="8" rx="2" fill="#2E5A45"/>
+  <text class="item" x="464" y="279">协议适配 · GatewayEvent 标准化</text>
+  <rect x="446" y="305" width="8" height="8" rx="2" fill="#2E5A45"/>
+  <text class="item" x="464" y="313">跨端身份识别与绑定</text>
+  <rect x="446" y="339" width="8" height="8" rx="2" fill="#2E5A45"/>
+  <text class="item" x="464" y="347">会话与项目上下文管理</text>
+  <rect x="446" y="373" width="8" height="8" rx="2" fill="#2E5A45"/>
+  <text class="item" x="464" y="381">指令路由 · 工作流编排</text>
+
+  <text class="mono" x="444" y="420" font-size="11">渠道可插拔 · 工作流复用</text>
+
+  <!-- flow: gateway -> agent (two-way) -->
+  <path class="flow" d="M740,300 L834,300" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text class="mono" x="787" y="282" font-size="11" text-anchor="middle">GatewayEvent</text>
+  <text class="mono" x="787" y="326" font-size="11" text-anchor="middle">成果回传</text>
+
+  <!-- ===== agent ===== -->
+  <rect x="840" y="160" width="260" height="260" rx="18" fill="#2E5A45"/>
+  <text class="mono-c" x="864" y="196" font-size="12" letter-spacing="3" opacity="0.65">ONE AGENT</text>
+  <text class="serif-c" x="864" y="230" font-size="24">空间设计助理</text>
+  <line x1="864" y1="248" x2="1076" y2="248" stroke="#F5F2E9" stroke-width="1" opacity="0.25"/>
+
+  <circle cx="870" cy="281" r="3.2" fill="#EDEAE0"/>
+  <text class="item-c" x="886" y="286">深化图纸工作流</text>
+  <circle cx="870" cy="321" r="3.2" fill="#EDEAE0"/>
+  <text class="item-c" x="886" y="326">历史案例检索</text>
+  <circle cx="870" cy="361" r="3.2" fill="#EDEAE0"/>
+  <text class="item-c" x="886" y="366">设计问答 · 可行性核对</text>
+
+  <text class="mono-c" x="864" y="400" font-size="11" opacity="0.6">server.py · tools/ · skills/</text>
+
+  <!-- flows to tools strip -->
+  <path class="flow" d="M580,440 L580,474" marker-end="url(#arr)"/>
+  <path class="flow" d="M970,420 L970,474" marker-end="url(#arr)"/>
+
+  <!-- ===== tools strip ===== -->
+  <rect x="420" y="478" width="680" height="56" rx="14" fill="#EFEBDD" stroke="#B9B29C" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text class="mono" x="444" y="512" font-size="12">TOOLS / MODELS：CAD 解析 (ezdxf) · 案例库检索 · 材料库匹配 · DeepSeek · ReportLab PDF</text>
+
+  <!-- caption -->
+  <text class="mono" x="580" y="572" font-size="12.5" text-anchor="middle">渠道只负责收发消息与身份线索 —— 用户识别、会话与路由统一在 Gateway，多端共享同一个 Agent 与工具链</text>
+</svg>
