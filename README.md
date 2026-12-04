@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo-banner.svg" width="520" alt="Studio Assist · 空间设计助理">
+  <img src="logo-banner.svg" width="520" alt="Studio Assist · 空间设计助理">
   <br/><br/>
   <h3>让资料先抵达一个可讨论的起点。</h3>
   <p>
@@ -18,7 +18,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/screenshot-home.png" alt="空间设计助理 · 首页截图" width="100%">
+  <img src="screenshot-home.png" alt="空间设计助理 · 首页截图" width="100%">
 </div>
 
 ## 演示视频
@@ -111,7 +111,7 @@ python server.py
 采用 **Gateway 模式**（与 OpenClaw 的 Gateway 同一思路）：渠道只做协议适配与消息收发，**身份识别、会话管理、指令路由与工作流编排统一收口在 Gateway**，因此同一个 Agent 和同一套工具链可以无差别地服务所有平台。
 
 <div align="center">
-  <img src="assets/gateway.svg" alt="Gateway 架构示意图" width="100%">
+  <img src="gateway.svg" alt="Gateway 架构示意图" width="100%">
 </div>
 
 新增渠道（如钉钉、企业微信应用）只需在 Gateway 增加一个适配器，工作流代码零改动。各端的具体用法见 [04 — 多端使用方式](#04--多端使用方式)。
@@ -147,19 +147,19 @@ python server.py
 **1 · 按记忆结构查看模型上下文** —— 每次调用实际发给 LLM 的完整内容，按系统提示与 Skill、设计师偏好、项目记忆、对话记录分层展示，附字符数与 token 统计，可按平台、调用类型筛选：
 
 <div align="center">
-  <img src="assets/dashboard-memory.png" alt="上下文看板 · 记忆结构" width="100%">
+  <img src="dashboard-memory.png" alt="上下文看板 · 记忆结构" width="100%">
 </div>
 
 **2 · 查看整体工作流程** —— 每次任务的任务计划、每一步的状态与耗时、总耗时与进度记录：
 
 <div align="center">
-  <img src="assets/dashboard-workflow.png" alt="上下文看板 · 工作流程" width="100%">
+  <img src="dashboard-workflow.png" alt="上下文看板 · 工作流程" width="100%">
 </div>
 
 **3 · 查看工具返回结果** —— 每个工具调用的输入摘要与完整返回值，模型结论的每一条证据来源都可点开核对：
 
 <div align="center">
-  <img src="assets/dashboard-tools.png" alt="上下文看板 · 工具返回结果" width="100%">
+  <img src="dashboard-tools.png" alt="上下文看板 · 工具返回结果" width="100%">
 </div>
 
 网页与飞书产生的调用记录按平台分别保存、分别查看。
@@ -170,7 +170,7 @@ Agent 不把所有资料塞进同一段聊天历史。Gateway 先识别设计师
 
 
 
-![记忆与上下文装配示意图](assets/memory-context.svg)
+![记忆与上下文装配示意图](memory-context.svg)
 
 ### 长期记忆
 
@@ -203,7 +203,7 @@ generated_cases/       任务运行产物与可下载文件
 ---
 
 <div align="center">
-  <img src="assets/logo.svg" width="40" alt="Studio Assist">
+  <img src="logo.svg" width="40" alt="Studio Assist">
   <br/>
   <sub><b>STUDIO / ASSIST</b> · SPACE DESIGN OPERATIONS</sub>
   <br/>
